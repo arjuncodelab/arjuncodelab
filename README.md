@@ -59,7 +59,9 @@ I'm a B.Tech Mechanical Engineer who moved into Data Science. I turn raw data in
 
 ---
 ### 🧩 Additional & Personal Projects
-- Side projects outside data analytics.
+- [Additional Projects](https://github.com/arjuncodelab/Additional-Projects)
+  - [Weather_Agent](https://github.com/arjuncodelab/Additional-Projects/tree/main/weather_agent)
+
 
 ### Contact:
 - [LinkedIn](https://www.linkedin.com/in/arjun-code-lab)
